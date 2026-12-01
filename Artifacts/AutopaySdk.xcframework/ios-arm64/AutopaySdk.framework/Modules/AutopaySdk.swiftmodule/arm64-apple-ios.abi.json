@@ -19340,6 +19340,43 @@
           },
           {
             "kind": "Var",
+            "name": "initWithoutPayment",
+            "printedName": "initWithoutPayment",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AutopaySdk.APRecurringActionEnum.Type) -> AutopaySdk.APRecurringActionEnum",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "APRecurringActionEnum",
+                    "printedName": "AutopaySdk.APRecurringActionEnum",
+                    "usr": "s:10AutopaySdk21APRecurringActionEnumO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AutopaySdk.APRecurringActionEnum.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APRecurringActionEnum",
+                        "printedName": "AutopaySdk.APRecurringActionEnum",
+                        "usr": "s:10AutopaySdk21APRecurringActionEnumO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10AutopaySdk21APRecurringActionEnumO18initWithoutPaymentyA2CmF",
+            "mangledName": "$s10AutopaySdk21APRecurringActionEnumO18initWithoutPaymentyA2CmF",
+            "moduleName": "AutopaySdk"
+          },
+          {
+            "kind": "Var",
             "name": "auto",
             "printedName": "auto",
             "children": [
@@ -28573,7 +28610,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(config:amount:orderId:summary:customerEmail:customerPhone:customParams:blikContentHeaderTitle:paymentViewCallback:payTappedCallback:customerFeeDidUpdatedCallback:tokenExpiredCallback:)",
+            "printedName": "init(config:amount:orderId:summary:customerEmail:customerPhone:customerFirstName:customerLastName:customParams:blikContentHeaderTitle:paymentViewCallback:payTappedCallback:customerFeeDidUpdatedCallback:tokenExpiredCallback:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -28592,6 +28629,36 @@
                 "name": "Double",
                 "printedName": "Swift.Double",
                 "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -28865,8 +28932,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:10AutopaySdk26APGatewayBaseViewModelDataV6config6amount7orderId7summary13customerEmail0M5Phone12customParams22blikContentHeaderTitle07paymentE8Callback09payTappedW00m13FeeDidUpdatedW0012tokenExpiredW0AcA8APConfigC_SdSSSgA3RSDyS2SGSgARyAA13APTransactionCSg_AA7APErrorCSgtcSgyAA0C4ItemV_AA013APTransactionG0CtcSgyAA010APCustomerZ0CSgcSgyAZcSgtcfc",
-            "mangledName": "$s10AutopaySdk26APGatewayBaseViewModelDataV6config6amount7orderId7summary13customerEmail0M5Phone12customParams22blikContentHeaderTitle07paymentE8Callback09payTappedW00m13FeeDidUpdatedW0012tokenExpiredW0AcA8APConfigC_SdSSSgA3RSDyS2SGSgARyAA13APTransactionCSg_AA7APErrorCSgtcSgyAA0C4ItemV_AA013APTransactionG0CtcSgyAA010APCustomerZ0CSgcSgyAZcSgtcfc",
+            "usr": "s:10AutopaySdk26APGatewayBaseViewModelDataV6config6amount7orderId7summary13customerEmail0M5Phone0M9FirstName0m4LastQ012customParams22blikContentHeaderTitle07paymentE8Callback09payTappedZ00m13FeeDidUpdatedZ0012tokenExpiredZ0AcA8APConfigC_SdSSSgA5TSDyS2SGSgATyAA13APTransactionCSg_AA7APErrorCSgtcSgyAA0C4ItemV_AA013APTransactionG0CtcSgyAA13APCustomerFeeCSgcSgyA0_cSgtcfc",
+            "mangledName": "$s10AutopaySdk26APGatewayBaseViewModelDataV6config6amount7orderId7summary13customerEmail0M5Phone0M9FirstName0m4LastQ012customParams22blikContentHeaderTitle07paymentE8Callback09payTappedZ00m13FeeDidUpdatedZ0012tokenExpiredZ0AcA8APConfigC_SdSSSgA5TSDyS2SGSgATyAA13APTransactionCSg_AA7APErrorCSgtcSgyAA0C4ItemV_AA013APTransactionG0CtcSgyAA13APCustomerFeeCSgcSgyA0_cSgtcfc",
             "moduleName": "AutopaySdk",
             "declAttributes": [
               "AccessControl"
@@ -31545,7 +31612,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(apConfig:orderId:customParams:styleManager:payTappedCallback:paymentViewCallback:tokenExpiredCallback:sizeChanged:)",
+            "printedName": "init(apConfig:orderId:customParams:recurringAction:customPayButtonTitle:customActivationFeeText:customerFirstName:customerLastName:styleManager:payTappedCallback:paymentViewCallback:tokenExpiredCallback:sizeChanged:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -31598,6 +31665,73 @@
                       }
                     ],
                     "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APCardActivationRecurringAction",
+                "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                "hasDefaultArg": true,
+                "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "hasDefaultArg": true,
@@ -31761,8 +31895,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:10AutopaySdk36APCardActivationGatewayContainerViewC8apConfig7orderId12customParams12styleManager17payTappedCallback07paymentgR0012tokenExpiredR011sizeChangedAcA8APConfigC_SSSgSDyS2SGSgAA07APStyleO0CyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA13APTransactionCSg_AA7APErrorCSgtcSgyA1_cSgySo6CGSizeVctcfc",
-            "mangledName": "$s10AutopaySdk36APCardActivationGatewayContainerViewC8apConfig7orderId12customParams12styleManager17payTappedCallback07paymentgR0012tokenExpiredR011sizeChangedAcA8APConfigC_SSSgSDyS2SGSgAA07APStyleO0CyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA13APTransactionCSg_AA7APErrorCSgtcSgyA1_cSgySo6CGSizeVctcfc",
+            "usr": "s:10AutopaySdk36APCardActivationGatewayContainerViewC8apConfig7orderId12customParams15recurringAction0L14PayButtonTitle0lD7FeeText17customerFirstName0u4LastW012styleManager17payTappedCallback07paymentG8Callback20tokenExpiredCallback11sizeChangedAcA8APConfigC_SSSgSDyS2SGSgAA0cd9RecurringO0OA4sA07APStyleZ0CyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA13APTransactionCSg_AA7APErrorCSgtcSgyA8_cSgySo6CGSizeVctcfc",
+            "mangledName": "$s10AutopaySdk36APCardActivationGatewayContainerViewC8apConfig7orderId12customParams15recurringAction0L14PayButtonTitle0lD7FeeText17customerFirstName0u4LastW012styleManager17payTappedCallback07paymentG8Callback20tokenExpiredCallback11sizeChangedAcA8APConfigC_SSSgSDyS2SGSgAA0cd9RecurringO0OA4sA07APStyleZ0CyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA13APTransactionCSg_AA7APErrorCSgtcSgyA8_cSgySo6CGSizeVctcfc",
             "moduleName": "AutopaySdk",
             "declAttributes": [
               "Preconcurrency",
@@ -31965,7 +32099,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(apConfig:orderId:customParams:payTappedCallback:paymentViewCallback:tokenExpiredCallback:sizeChanged:)",
+            "printedName": "init(apConfig:orderId:customParams:recurringAction:customPayButtonTitle:customActivationFeeText:customerFirstName:customerLastName:payTappedCallback:paymentViewCallback:tokenExpiredCallback:sizeChanged:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -32018,6 +32152,73 @@
                       }
                     ],
                     "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APCardActivationRecurringAction",
+                "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                "hasDefaultArg": true,
+                "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "hasDefaultArg": true,
@@ -32183,8 +32384,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:10AutopaySdk27APCardActivationGatewayViewV8apConfig7orderId12customParams17payTappedCallback07paymentfO0012tokenExpiredO011sizeChangedAcA8APConfigC_SSSgSDyS2SGSgyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA0X0CSg_AA7APErrorCSgtcSgyAZcSgySo6CGSizeVcSgtcfc",
-            "mangledName": "$s10AutopaySdk27APCardActivationGatewayViewV8apConfig7orderId12customParams17payTappedCallback07paymentfO0012tokenExpiredO011sizeChangedAcA8APConfigC_SSSgSDyS2SGSgyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA0X0CSg_AA7APErrorCSgtcSgyAZcSgySo6CGSizeVcSgtcfc",
+            "usr": "s:10AutopaySdk27APCardActivationGatewayViewV8apConfig7orderId12customParams15recurringAction0K14PayButtonTitle0kD7FeeText17customerFirstName0t4LastV017payTappedCallback07paymentfZ0012tokenExpiredZ011sizeChangedAcA8APConfigC_SSSgSDyS2SGSgAA0cd9RecurringN0OA4RyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA13APTransactionCSg_AA7APErrorCSgtcSgyA5_cSgySo6CGSizeVcSgtcfc",
+            "mangledName": "$s10AutopaySdk27APCardActivationGatewayViewV8apConfig7orderId12customParams15recurringAction0K14PayButtonTitle0kD7FeeText17customerFirstName0t4LastV017payTappedCallback07paymentfZ0012tokenExpiredZ011sizeChangedAcA8APConfigC_SSSgSDyS2SGSgAA0cd9RecurringN0OA4RyAA13APGatewayItemV_AA17APTransactionDataCtcSgyAA13APTransactionCSg_AA7APErrorCSgtcSgyA5_cSgySo6CGSizeVcSgtcfc",
             "moduleName": "AutopaySdk",
             "declAttributes": [
               "Preconcurrency",
@@ -32328,6 +32529,224 @@
         "printedName": "Combine",
         "declKind": "Import",
         "moduleName": "AutopaySdk"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "APCardActivationRecurringAction",
+        "printedName": "APCardActivationRecurringAction",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "initWithoutPayment",
+            "printedName": "initWithoutPayment",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AutopaySdk.APCardActivationRecurringAction.Type) -> AutopaySdk.APCardActivationRecurringAction",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "APCardActivationRecurringAction",
+                    "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                    "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AutopaySdk.APCardActivationRecurringAction.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APCardActivationRecurringAction",
+                        "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                        "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10AutopaySdk31APCardActivationRecurringActionO18initWithoutPaymentyA2CmF",
+            "mangledName": "$s10AutopaySdk31APCardActivationRecurringActionO18initWithoutPaymentyA2CmF",
+            "moduleName": "AutopaySdk"
+          },
+          {
+            "kind": "Var",
+            "name": "initWithRefund",
+            "printedName": "initWithRefund",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AutopaySdk.APCardActivationRecurringAction.Type) -> AutopaySdk.APCardActivationRecurringAction",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "APCardActivationRecurringAction",
+                    "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                    "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AutopaySdk.APCardActivationRecurringAction.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APCardActivationRecurringAction",
+                        "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                        "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10AutopaySdk31APCardActivationRecurringActionO14initWithRefundyA2CmF",
+            "mangledName": "$s10AutopaySdk31APCardActivationRecurringActionO14initWithRefundyA2CmF",
+            "moduleName": "AutopaySdk",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APCardActivationRecurringAction",
+                "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APCardActivationRecurringAction",
+                "printedName": "AutopaySdk.APCardActivationRecurringAction",
+                "usr": "s:10AutopaySdk31APCardActivationRecurringActionO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10AutopaySdk31APCardActivationRecurringActionO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s10AutopaySdk31APCardActivationRecurringActionO2eeoiySbAC_ACtFZ",
+            "moduleName": "AutopaySdk",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10AutopaySdk31APCardActivationRecurringActionO9hashValueSivp",
+            "mangledName": "$s10AutopaySdk31APCardActivationRecurringActionO9hashValueSivp",
+            "moduleName": "AutopaySdk",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AutopaySdk31APCardActivationRecurringActionO9hashValueSivg",
+                "mangledName": "$s10AutopaySdk31APCardActivationRecurringActionO9hashValueSivg",
+                "moduleName": "AutopaySdk",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10AutopaySdk31APCardActivationRecurringActionO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s10AutopaySdk31APCardActivationRecurringActionO4hash4intoys6HasherVz_tF",
+            "moduleName": "AutopaySdk",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:10AutopaySdk31APCardActivationRecurringActionO",
+        "mangledName": "$s10AutopaySdk31APCardActivationRecurringActionO",
+        "moduleName": "AutopaySdk",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
       },
       {
         "kind": "Import",
@@ -35624,6 +36043,28 @@
           },
           {
             "kind": "Conformance",
+            "name": "AccessibilityRotorContent",
+            "printedName": "AccessibilityRotorContent",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI25AccessibilityRotorContentP",
+            "mangledName": "$s7SwiftUI25AccessibilityRotorContentP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Commands",
             "printedName": "Commands",
             "children": [
@@ -35684,6 +36125,28 @@
             ],
             "usr": "s:7SwiftUI7GestureP",
             "mangledName": "$s7SwiftUI7GestureP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SceneAccessoryContent",
+            "printedName": "SceneAccessoryContent",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI21SceneAccessoryContentP",
+            "mangledName": "$s7SwiftUI21SceneAccessoryContentP"
           },
           {
             "kind": "Conformance",
@@ -37422,55 +37885,69 @@
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "IntegerLiteral",
       "offset": 241,
-      "length": 4,
+      "length": 18,
       "value": "2"
     },
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "IntegerLiteral",
-      "offset": 255,
-      "length": 10,
+      "offset": 269,
+      "length": 4,
       "value": "3"
     },
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "IntegerLiteral",
-      "offset": 275,
-      "length": 7,
+      "offset": 283,
+      "length": 10,
       "value": "4"
     },
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
+      "kind": "IntegerLiteral",
+      "offset": 303,
+      "length": 7,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "StringLiteral",
-      "offset": 1364,
+      "offset": 1489,
       "length": 19,
       "value": "\"INIT_WITH_PAYMENT\""
     },
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "StringLiteral",
-      "offset": 1410,
+      "offset": 1535,
       "length": 18,
       "value": "\"INIT_WITH_REFUND\""
     },
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "StringLiteral",
-      "offset": 1445,
+      "offset": 1584,
+      "length": 22,
+      "value": "\"INIT_WITHOUT_PAYMENT\""
+    },
+    {
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
+      "kind": "StringLiteral",
+      "offset": 1623,
       "length": 6,
       "value": "\"AUTO\""
     },
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "StringLiteral",
-      "offset": 1474,
+      "offset": 1652,
       "length": 12,
       "value": "\"DEACTIVATE\""
     },
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/Models\/APRecurringActionEnum.swift",
       "kind": "StringLiteral",
-      "offset": 1506,
+      "offset": 1684,
       "length": 9,
       "value": "\"UNKNOWN\""
     },
@@ -39157,7 +39634,14 @@
     {
       "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/UI\/Views\/Payments\/CardActivationView\/APCardActivationGatewayViewModel.swift",
       "kind": "FloatLiteral",
-      "offset": 10152,
+      "offset": 11576,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/AutopaySdk\/UI\/Views\/Payments\/CardActivationView\/APCardActivationGatewayViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 11626,
       "length": 3,
       "value": "1.0"
     },
@@ -39414,189 +39898,189 @@
       "value": "\"0\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 738,
       "length": 15,
       "value": "\"applepay_cert\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 886,
       "length": 14,
       "value": "\"autopay_cert\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1031,
       "length": 13,
       "value": "\"camera_icon\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1164,
       "length": 7,
       "value": "\"check\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1304,
       "length": 14,
       "value": "\"chevron_down\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1464,
       "length": 21,
       "value": "\"chevron_expand_down\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1618,
       "length": 14,
       "value": "\"chevron_left\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1761,
       "length": 12,
       "value": "\"chevron_up\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1902,
       "length": 12,
       "value": "\"error_icon\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2052,
       "length": 17,
       "value": "\"group_apple_pay\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2198,
       "length": 12,
       "value": "\"group_auto\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2348,
       "length": 17,
       "value": "\"group_auto_blik\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2494,
       "length": 12,
       "value": "\"group_blik\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2635,
       "length": 12,
       "value": "\"group_bnpl\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2785,
       "length": 17,
       "value": "\"group_bnpl_blik\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2931,
       "length": 12,
       "value": "\"group_card\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3068,
       "length": 10,
       "value": "\"group_fr\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3218,
       "length": 18,
       "value": "\"group_google_pay\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3381,
       "length": 20,
       "value": "\"group_installments\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3528,
       "length": 11,
       "value": "\"group_pbl\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3678,
       "length": 17,
       "value": "\"group_undefined\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3837,
       "length": 19,
       "value": "\"group_visa_mobile\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3989,
       "length": 14,
       "value": "\"group_wallet\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4142,
       "length": 17,
       "value": "\"mastercard_cert\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4284,
       "length": 10,
       "value": "\"pci_cert\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4429,
       "length": 15,
       "value": "\"rounded close\""
     },
     {
-      "filePath": "\/Users\/krystiankulawiak\/Library\/Developer\/Xcode\/DerivedData\/AutopaySdk-fxqjemurkktyzmfymmhbuwduiosy\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/krystiankulawiak\/ios-sdk\/AutopaySdk\/.derived\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AutopaySdk\/IntermediateBuildFilesPath\/AutopaySdk.build\/Release-iphoneos\/AutopaySdk.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4571,
       "length": 11,

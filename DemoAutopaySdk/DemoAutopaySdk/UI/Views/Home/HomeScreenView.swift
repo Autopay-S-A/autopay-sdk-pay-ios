@@ -44,29 +44,8 @@ struct HomeScreenView: View {
                     }
                     .accessibilityLabel("demo_card_autopayment_button")
                 }
-                ToolbarItem(placement: .topBarLeading) {
-                    HStack(alignment: .lastTextBaseline, spacing: 6) {
-                        Image("logo_autopay")
-                            .resizable()
-                            .scaledToFit()
-                            .frame(height: 24)
-                            .padding(.bottom, 4)
-                        Image("logo_autopay_text")
-                            .resizable()
-                            .scaledToFit()
-                            .foregroundStyle(colorManager.textColor)
-                            .frame(height: 24)
-                        Image("logo_autopay_text_sdk")
-                            .resizable()
-                            .scaledToFit()
-                            .foregroundStyle(colorManager.textColor)
-                            .frame(height: 10)
-                            .padding(.bottom, 4)
-                    }
-                    .accessibilityElement(children: .combine)
-                    .accessibilityLabel("demo_logo_autopay")
-                }
             })
+            .modifier(LogoToolbarModifier(logo: logoView))
             .navigationBarTitleDisplayMode(.inline)
             .fullScreenCover(
                 isPresented: $viewModel.shouldShowPaymentStatus,
@@ -79,6 +58,29 @@ struct HomeScreenView: View {
         }
         .navigationViewStyle(.stack)
         .accentColor(colorManager.brandColor)
+    }
+    
+    private var logoView: some View {
+        HStack(alignment: .lastTextBaseline, spacing: 6) {
+            Image("logo_autopay")
+                .resizable()
+                .scaledToFit()
+                .frame(height: 24)
+                .padding(.bottom, 4)
+            Image("logo_autopay_text")
+                .resizable()
+                .scaledToFit()
+                .foregroundStyle(colorManager.textColor)
+                .frame(height: 24)
+            Image("logo_autopay_text_sdk")
+                .resizable()
+                .scaledToFit()
+                .foregroundStyle(colorManager.textColor)
+                .frame(height: 10)
+                .padding(.bottom, 4)
+        }
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("demo_logo_autopay")
     }
 
     private var paymentFormView: some View {
@@ -218,6 +220,28 @@ struct HomeScreenView: View {
             size: .large,
             isEnabled: viewModel.isLoading == false
         ))
+    }
+}
+
+private struct LogoToolbarModifier<Logo: View>: ViewModifier {
+    let logo: Logo
+
+    @ViewBuilder
+    func body(content: Content) -> some View {
+        if #available(iOS 26.0, *) {
+            content.toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    logo.fixedSize(horizontal: true, vertical: false)
+                }
+                .sharedBackgroundVisibility(.hidden)
+            }
+        } else {
+            content.toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    logo
+                }
+            }
+        }
     }
 }
 

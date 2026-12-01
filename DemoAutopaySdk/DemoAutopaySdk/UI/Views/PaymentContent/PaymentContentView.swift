@@ -72,8 +72,11 @@ struct PaymentContentView: View {
             data: APGatewayBaseViewModelData(
                 config: SdkConfigManager.shared.config,
                 amount: Double(SdkConfigManager.shared.param(for: .price).replacingOccurrences(of: ",", with: ".")) ?? 29.00,
+                orderId: "demo_" + String(UUID().uuidString.prefix(27)),
                 summary: SdkConfigManager.shared.param(for: .paymentSummary),
                 customerEmail: SdkConfigManager.shared.param(for: .email),
+                customerFirstName: "Jan",
+                customerLastName: "Kowalski",
                 paymentViewCallback: { result, error in
                     viewModel.transactionCompleted(result: result, error: error)
                 },
@@ -92,6 +95,9 @@ struct PaymentContentView: View {
     var cardActivationView: some View {
         APCardActivationGatewayView(
             apConfig: SdkConfigManager.shared.config,
+            orderId: "demo_" + String(UUID().uuidString.prefix(27)),
+            customerFirstName: "Jan",
+            customerLastName: "Kowalski",
             paymentViewCallback:  { result, error in
                 viewModel.transactionCompleted(result: result, error: error)
             })
